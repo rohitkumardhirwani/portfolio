@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohit Kumar | Full-Stack Web Developer</title>
+  <meta name="description" content="Portfolio of Rohit Kumar, a full-stack web developer building SaaS platforms, portfolio sites and utility apps.">
+  <meta name="theme-color" content="#161b22">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#home" class="logo">Rohit Kumar</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <h1 class="hero__hello">Hello <span class="accent-line"></span></h1>
+          <p class="hero__name">I'm Rohit</p>
+          <h2 class="hero__role">Full-Stack<br>Web Developer</h2>
+          <p class="hero__sub">I build SaaS platforms, portfolio sites and useful tools, from clean interfaces to working backends.</p>
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--primary">Got a project?</a>
+            <a href="https://www.linkedin.com/in/rohitkumardhirwani/" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="hero__photo reveal">
+          <div class="ring ring--outer"></div>
+          <div class="ring ring--inner"></div>
+          <div class="avatar">
+            <img src="assets/images/avatar.png" alt="Portrait of Rohit Kumar" id="avatarImg">
+            <span class="avatar__fallback" id="avatarFallback" aria-hidden="true">RK</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-strip">
+        <div class="container skills-strip__inner">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span>
+          <span>React</span><span>Supabase</span><span>Git</span><span>GitHub</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <ul class="services reveal">
+          <li>
+            <span class="services__icon" aria-hidden="true">&lt;/&gt;</span>
+            <span>Website Development</span>
+          </li>
+          <li>
+            <span class="services__icon" aria-hidden="true">&#9638;</span>
+            <span>SaaS &amp; Web App Development</span>
+          </li>
+          <li>
+            <span class="services__icon" aria-hidden="true">&#9729;</span>
+            <span>Deployment &amp; Hosting</span>
+          </li>
+        </ul>
+
+        <div class="about__text reveal">
+          <h3 class="section-title">About me</h3>
+          <p>I'm a web developer who enjoys turning ideas into complete, working products. I work across the front end and back end, building everything from multi-page SaaS interfaces to personal portfolio sites and everyday utility apps.</p>
+          <p>Alongside development I study computer science and management, which helps me think about products as both good code and good business.</p>
+          <div class="stats">
+            <div class="stat"><div class="stat__num"><strong data-count="7">0</strong><span class="plus">+</span></div><small>Projects built</small></div>
+            <div class="stat"><div class="stat__num"><strong data-count="10">0</strong><span class="plus">+</span></div><small>Tools &amp; technologies</small></div>
+            <div class="stat"><div class="stat__num"><strong data-count="1">0</strong><span class="plus">+</span></div><small>Featured live app</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <h3 class="section-title reveal">Projects</h3>
+        <div class="projects__grid">
+
+          <article class="card reveal">
+            <div class="card__thumb card__thumb--two" aria-hidden="true">
+              <span>Invoice Pro</span>
+            </div>
+            <div class="card__body">
+              <h4>Invoice Pro</h4>
+              <p>A clean invoicing tool for creating, managing and sharing professional invoices without the spreadsheet hassle.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="card__links">
+                <a href="https://rohitkumardhirwani.github.io/invoicepro/" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Live Demo</a>
+                <a href="https://github.com/rohitkumardhirwani/invoicepro" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <p class="projects__more reveal">More work on <a href="https://github.com/rohitkumardhirwani" target="_blank" rel="noopener">github.com/rohitkumardhirwani</a></p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="container contact__inner reveal">
+        <h3 class="section-title">Let's work together</h3>
+        <p>Have an idea, a project or just want to say hi? My inbox is open.</p>
+        <a href="mailto:connectrohitkumardhirwani@gmail.com" class="btn btn--primary btn--lg">connectrohitkumardhirwani@gmail.com</a>
+        <ul class="socials">
+          <li><a href="https://www.linkedin.com/in/rohitkumardhirwani/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/rohitkumardhirwani" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="mailto:connectrohitkumardhirwani@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Rohit Kumar. Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
